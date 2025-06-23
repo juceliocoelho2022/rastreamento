@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suporte | Track Brasil Express</title>
+
+  <!-- Fontes e ícones -->
+  <link rel="stylesheet" href="css/pages/suporte.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="navbar-container">
+      <img src="img/logo.png" alt="Logo RastroBR" class="logo" />
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="envio.html">Envio</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+
+          <!-- Dropdown Menu -->
+          <div class="dropdown" onclick="toggleDropdown(event)">
+            <a href="#" class="dropbtn">Suporte ▾</a>
+            <div class="dropdown-content">
+              <a href="suporte.html">Central de Suporte</a>
+              <a href="perguntas-frequentes.html">Perguntas Frequentes</a>
+              <a href="fale-conosco.html">Fale Conosco</a>
+            </div>
+          </div>
+
+          <li><a href="conta.html">Minha Conta</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Central de Suporte</h1>
+    <br>
+    <img src="img/fundo-futurista.png" alt="Caminhão Track Brasil Express" class="banner-caminhao">
+
+    <div class="contact-info">
+      <div class="contact-details">
+        <p><strong>Email:</strong> suporte@rastrobr.com.br</p>
+        <p><strong>Telefone:</strong> (11) 4002-8922</p>
+        <p><strong>Atendimento:</strong> Segunda a Sexta, das 8h às 18h</p>
+      </div>
+      
+      <!-- Foto do atendente -->
+      <div class="atendente">
+        <img src="img/ilustracao-suporte.png" alt="Atendente" class="foto-atendente" />
+        <p><strong>Atendente Virtual</strong></p>
+      </div>
+    </div>
+
+    <a href="#" class="btn-voltar">Voltar à Página Inicial</a>
+  </main>
+
+  <script src="js/suporte.js"></script>
+</body>
+
+</html>

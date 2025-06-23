@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resultados de Frete</title>
+  <link rel="stylesheet" href="css/pages/resultados-frete.css" />
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header class="top-bar">
+    <div class="logo">
+      <img src="img/logo-mini.png" alt="Track Brasil Express Logo" />
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav class="menu" id="menu">
+      <a href="index.html">Início</a>
+      <a href="frete.html">Frete</a>
+      <a href="trackbrasilexpress.html">Sobre a Track Brasil Express</a>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">Pedidos ▾</a>
+        <div class="dropdown-content">
+          <a href="criar-pedido.html">Criar Pedido</a>
+          <a href="pedidos.html">Meus Pedidos</a>
+          <a href="rastreamento.html">Rastrear Encomenda</a>
+        </div>
+      </div>
+      <a href="suporte.html">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Main Content Section -->
+  <div class="container">
+    <h1>Opções de Frete Disponíveis</h1>
+    <p>Com base na sua consulta, confira as opções de frete para o seu destino.</p>
+
+    <!-- Tabela de resultados -->
+    <table>
+      <thead>
+        <tr>
+          <th>Estado/País</th>
+          <th>Tipo de Frete</th>
+          <th>Preço</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Exemplo de dados de frete -->
+        <tr>
+          <td>São Paulo</td>
+          <td>Express</td>
+          <td>R$ 50,00</td>
+        </tr>
+        <tr>
+          <td>Rio de Janeiro</td>
+          <td>Padrão</td>
+          <td>R$ 30,00</td>
+        </tr>
+        <tr>
+          <td>Minas Gerais</td>
+          <td>VIP</td>
+          <td>R$ 80,00</td>
+        </tr>
+        <tr>
+          <td>Estados Unidos</td>
+          <td>Internacional</td>
+          <td>$ 100,00</td>
+        </tr>
+        <tr>
+          <td>Argentina</td>
+          <td>Internacional</td>
+          <td>$ 80,00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Estado ou País selecionado (dado vindo da URL) -->
+    <div id="consulta-info" class="consulta-info">
+      <h2>Detalhes da Consulta</h2>
+      <div class="consulta-info-item">
+        <p><strong>Origem:</strong> <span id="origem-info"></span></p>
+      </div>
+      <div class="consulta-info-item">
+        <p><strong>Destino:</strong> <span id="destino-info"></span></p>
+      </div>
+      <div class="consulta-info-item">
+        <p><strong>Itinerário:</strong> <span id="itinerario-info"></span></p>
+      </div>
+    </div>
+
+    <!-- Botão de Voltar ao Início -->
+    <div class="botao-container">
+      <a href="index.html">
+        <button class="btn-voltar">Voltar ao Início</button>
+      </a>
+    </div>
+    <br>
+    <div class="botao-container">
+      <a href="frete.html">
+        <button class="btn-voltar">Fretes</button>
+      </a>
+    </div>
+  </div>
+
+
+
+</body>
+
+</html>

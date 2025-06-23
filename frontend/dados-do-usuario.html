@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dados do Usuário | RastroBR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/pages/dados-do-usuario.css">
+</head>
+<body>
+  <a href="conta.html" class="btn-back">
+    <button><i class="fas fa-arrow-left"></i> Sair</button>
+  </a>
+   
+  
+    <div class="box">
+      <h2>Bem-vindo, <span id="nomeUsuario">Usuário</span>!</h2>
+      <p><strong>Último Pedido:</strong> <span id="ultimoPedido">Nenhum</span></p>
+      <p><strong>Status:</strong> <span id="statusConta">Novo</span></p>
+    
+      <br>
+      <h2>Histórico de Pedidos de <span id="nomeCliente">Usuário</span></h2>
+
+      <!-- Botão para acessar histórico -->
+      <a href="historico-pedidos.html" class="btn-historico">
+        <button>Acessar Histórico de Pedidos</button>
+      </a>
+      <a href="pedidos.html" class="btn-historico">
+        <button>Meua Pedidos</button>
+      </a>
+    </div>
+    
+    
+  </div>
+   
+  <footer>
+    <p>&copy; 2025 Track Brasil Express - Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    // Recuperar nome salvo
+    const nome = localStorage.getItem('nomeCliente');
+
+    if (nome) {
+      document.getElementById('nomeUsuario').textContent = nome;
+    }
+  </script>
+</body>
+</html>

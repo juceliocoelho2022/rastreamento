@@ -1,0 +1,439 @@
+/* Reset de estilos básicos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url('../img/fundo-futurista.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+
+header {
+  background: #005B8B;
+  padding: 15px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+}
+
+.nav-menu ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav-menu ul li {
+  margin-left: 30px;
+}
+
+.nav-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.nav-menu a:hover {
+  color: #ff6f61;
+}
+
+/* Container principal */
+main.container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.contact-info p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  color: #333;
+  font-size: 28px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.social-icons a:hover {
+  color: #ff6f61;
+  transform: scale(1.2);
+}
+
+.btn-voltar {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 30px;
+  background: #005B8B;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+
+.btn-voltar:hover {
+  background-color: #ff6f61;
+}
+
+/* Imagem futurista de suporte */
+.container img {
+  max-width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.container img:hover {
+  transform: scale(1.05);
+}
+
+/* Media Queries para responsividade */
+@media (max-width: 768px) {
+  .nav-menu ul {
+    display: block;
+    text-align: center;
+  }
+
+  .nav-menu ul li {
+    margin: 10px 0;
+  }
+
+  .social-icons {
+    margin-top: 20px;
+  }
+}
+body {
+  background-color: #0a1a2f; /* azul escuro de fundo */
+  color: #ffffff; /* texto branco para contraste */
+  font-family: 'Inter', sans-serif;
+}
+
+.navbar {
+  background-color: #081524;
+  color: white;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #00bfff; /* ciano claro ao passar o mouse */
+}
+
+.banner-caminhao {
+  width: 100%;
+  max-width: 1000px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.2);
+}
+
+h1 {
+  color: #00bfff; /* destaque com ciano */
+}
+
+.contact-info strong {
+  color: #41e600; /* laranja para chamar atenção */
+}
+
+.btn-voltar {
+  background-color: #41e600;
+  color: #fff;
+  padding: 10px 20px;
+  display: inline-block;
+  text-decoration: none;
+  margin-top: 20px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.btn-voltar:hover {
+  background-color: #41e600;
+}
+
+.social-icons a {
+  color: #00bfff;
+  font-size: 24px;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #41e600;
+}
+.banner-caminhao {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(0, 191, 255, 0.4);
+  animation: aparecer 1s ease-out;
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.contact-info-top {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: rgba(0, 10, 30, 0.85);
+  color: #ffffff;
+  padding: 15px 20px 15px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  z-index: 1000;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  animation: aparecer 0.8s ease-out;
+  max-width: 280px;
+}
+
+.contact-info-top i {
+  margin-right: 6px;
+  color: #00bfff;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #ffa500;
+  font-size: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.close-btn:hover {
+  color: #ff6600;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-menu a:hover {
+  background: #00c6ff;
+  color: #000;
+  border-radius: 8px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+  position: absolute;
+  background-color: #1e1e1e;
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.4);
+  border-radius: 8px;
+  z-index: 1;
+  top: 100%;
+  left: 0;
+}
+
+.dropdown-content.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #00c6ff;
+  color: #000;
+  border-radius: 8px;
+}
+
+@media (hover: hover) {
+  .dropdown:hover .dropdown-content {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
+
+/* Menu para telas menores */
+@media (max-width: 768px) {
+  .nav-menu {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    background-color: transparent;
+    transform: none;
+    transition: none;
+  }
+
+  .dropdown-content a {
+    background-color: #1e1e1e;
+    margin-left: 10px;
+    border-radius: 5px;
+  }
+}
+/* Container principal para as informações de contato */
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 30px;
+}
+
+/* Detalhes de contato */
+.contact-details {
+  flex: 1;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.contact-details p {
+  margin: 10px 0;
+}
+
+.contact-details strong {
+  color: #00c6ff;
+}
+
+/* Foto do atendente */
+.atendente {
+  flex: 1;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.foto-atendente {
+  max-width: 150px;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.atendente strong {
+  color: #00c6ff;
+}
+
+/* Botão de Voltar */
+.btn-voltar {
+  display: inline-block;
+  background-color: #00c6ff;
+  color: #000;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn-voltar:hover {
+  background-color: #00b0e6;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.ilustracao-suporte {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .contact-details, .atendente {
+    flex: none;
+    width: 100%;
+  }
+}

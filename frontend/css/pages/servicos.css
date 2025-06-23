@@ -1,0 +1,169 @@
+/* Resetando margens e preenchimento para todos os elementos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Definindo a fonte e o background do corpo */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #121212; /* Fundo escuro mais suave */
+  background-image: url('../../img/fundo-futurista.jpg'); /* Sua imagem de fundo */
+  background-size: cover; /* Ajusta a imagem de fundo para cobrir toda a tela */
+  background-position: center;
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-x: hidden;
+  position: relative; /* Para garantir que a imagem de fundo seja aplicada corretamente */
+}
+
+/* Adicionando uma camada de sobreposição futurista para melhorar a legibilidade */
+body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, rgba(29, 191, 115, 0.6), rgba(56, 57, 60, 0.8)); /* Gradiente futurista */
+  z-index: -1;
+}
+
+/* Estilo da barra de navegação */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.6); /* Barra de navegação com fundo mais suave */
+  padding: 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 50px;
+}
+
+.nav-menu ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav-menu ul li {
+  margin: 0 15px;
+}
+
+.nav-menu ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.nav-menu ul li a:hover {
+  color: #1dbf73; /* Cor futurista de destaque */
+}
+
+/* Estilo da seção de introdução */
+.intro {
+  text-align: center;
+  padding-top: 100px; /* Espaço abaixo da barra de navegação */
+}
+
+.intro h1 {
+  font-size: 3rem;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.intro p {
+  font-size: 1.2rem;
+  color: #ddd;
+  margin-top: 15px;
+  margin-bottom: 40px;
+}
+
+/* Cartões de serviços */
+.cards-servicos {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.card {
+  background-color: rgba(0, 0, 0, 0.7); /* Cartões mais suaves, mas ainda com a transparência */
+  border-radius: 10px;
+  width: 250px;
+  margin: 20px;
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.card h2 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-top: 15px;
+}
+
+.card p {
+  color: #bbb;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+/* Hover para o efeito de zoom nas imagens e card */
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+/* Efeito futurista de ampliação e descrição do serviço */
+.card.open .card-content {
+  display: block;
+}
+
+.card-content {
+  display: none;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 20px;
+  text-align: left;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+/* Estilo do rodapé */
+footer {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #ddd;
+  text-align: center;
+  padding: 15px;
+  font-size: 1rem;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}

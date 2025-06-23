@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Brasil Express</title>
+  <link rel="stylesheet" href="css/pages/envio.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="img/logo-mini.png" alt="Track Brasil Express Logo" />
+    </div>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="envio.html">Envio</a>
+      <a href="rastreamento.html">Rastreamento</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="suporte.html">Suporte</a>
+      <a href="dados-do-usuario.html">Minha Conta</a>
+      <a href="registro.html">Registrar-se</a>
+      <a href="login.html">Admin</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-texto">
+      <h1>Envio de Encomendas</h1>
+      <p>Complete o formulário abaixo para enviar sua encomenda.</p>
+    </div>
+  </section>
+
+  <main>
+    <h2>Envio de Encomenda</h2>
+    <div class="form-container">
+      <label for="destinatario">Nome do Destinatário:</label>
+      <input type="text" id="destinatario" placeholder="Digite o nome" required />
+  
+      <label for="cliente">Nome do Cliente:</label>
+      <input type="text" id="cliente" placeholder="Digite seu nome" required />
+  
+      <label for="endereco">Endereço de Envio:</label>
+      <input type="text" id="endereco" placeholder="Digite o endereço" required />
+  
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" placeholder="Digite seu telefone" required />
+  
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" placeholder="Digite seu e-mail" required />
+  
+      <button onclick="confirmarEnvio()">Confirmar Envio</button>
+    </div>
+  
+    <div id="codigoRastreioContainer" class="rastreamento" style="display:none;">
+      <h2>Detalhes do Rastreamento</h2>
+      <p>Seu código de rastreamento é: <span id="codigoRastreioDisplay"></span></p>
+      <input type="text" id="codigoRastreio" readonly />
+      <button onclick="copiarCodigo()">Copiar</button>
+    </div>
+  </main>
+  
+  <footer>
+    <p>© 2025 Track Brasil Express - Todos os direitos reservados.</p>
+    <br>
+    <div class="redes-sociais">
+      <a href="https://www.facebook.com" target="_blank"><img src="img/icones/facebook.png" alt="Facebook" /></a>
+      <a href="https://www.instagram.com" target="_blank"><img src="img/icones/instagram.png" alt="Instagram" /></a>
+      <a href="https://www.linkedin.com" target="_blank"><img src="img/icones/linkedin.png" alt="LinkedIn" /></a>
+      <a href="https://www.whatsapp.com" target="_blank"><img src="img/icones/whatsapp.png" alt="WhatsApp" /></a>
+    </div>
+  </footer>
+
+  <script src="js/envio.js"></script>
+</body>
+</html>

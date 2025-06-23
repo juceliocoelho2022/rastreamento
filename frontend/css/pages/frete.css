@@ -1,0 +1,212 @@
+/* Menu Lateral */
+/* Define a fonte base e o tamanho do texto */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px; /* Tamanho da fonte aumentado para melhorar a leitura */
+    line-height: 1.6; /* Maior espaçamento entre as linhas */
+    color: #333; /* Cor do texto mais suave */
+    background-color: #f4f4f4; /* Cor de fundo mais clara */
+    padding: 20px; /* Espaçamento ao redor da página */
+  }
+  
+  /* Estilo para o título principal */
+  h1 {
+    font-size: 42px; /* Tamanho maior para o título */
+    color: #2c3e50; /* Cor mais forte para o título */
+    text-align: center; /* Centraliza o título */
+    margin-bottom: 30px; /* Espaço abaixo do título */
+  }
+  
+  /* Estilo para os cabeçalhos das colunas na tabela */
+  th {
+    font-size: 30px; /* Aumenta o tamanho da fonte */
+    color: #fff; /* Cor do texto branco */
+    background-color: #34495e; /* Cor de fundo para o cabeçalho */
+    padding: 15px; /* Mais espaçamento nas células */
+    text-align: left; /* Alinha o texto à esquerda */
+  }
+  
+  /* Estilo para as células da tabela */
+  td {
+    font-size: 18px; /* Tamanho da fonte das células aumentado */
+    padding: 12px; /* Mais espaçamento dentro das células */
+    text-align: left; /* Alinha o texto à esquerda */
+    border-bottom: 1px solid #ddd; /* Linha divisória mais sutil */
+  }
+  
+  /* Estilo para a tabela em geral */
+  table {
+    width: 100%; /* Garantir que a tabela ocupe toda a largura */
+    border-collapse: collapse; /* Retira o espaçamento entre as células */
+    margin-top: 20px; /* Espaço superior */
+  }
+  
+  /* Estilo para os links */
+  a {
+    color: #3498db; /* Cor azul para links */
+    text-decoration: none; /* Remove o sublinhado */
+  }
+  
+  a:hover {
+    text-decoration: underline; /* Sublinha o link quando estiver sobre ele */
+  }
+  
+  /* Estilo para as linhas alternadas da tabela */
+  tr:nth-child(even) {
+    background-color: #ecf0f1; /* Cor de fundo alternada */
+  }
+  
+  /* Estilo para o botão (se houver) */
+  button {
+    font-size: 18px; /* Tamanho maior para o texto do botão */
+    padding: 15px 30px; /* Tamanho do botão aumentado */
+    background-color: #3498db; /* Cor do botão */
+    color: white; /* Cor do texto no botão */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #2980b9; /* Cor do botão quando sobrevoado */
+  }
+  
+.menu-lateral {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+.menu-lateral a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.menu-lateral a:hover {
+    color: #f1f1f1;
+}
+
+.menu-lateral .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+/* Conteúdo principal */
+.content {
+    margin-left: 0;
+    padding: 20px;
+    transition: margin-left 0.5s;
+}
+
+#tabelaFrete {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tabelaFrete th, #tabelaFrete td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#tabelaFrete th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Responsividade */
+@media screen and (max-width: 600px) {
+    .menu-lateral a {
+        font-size: 18px;
+    }
+
+    #tabelaFrete th, #tabelaFrete td {
+        font-size: 14px;
+    }
+}
+/* Define a fonte base e o tamanho do texto */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px; /* Tamanho da fonte aumentado para melhorar a leitura */
+    line-height: 1.6; /* Maior espaçamento entre as linhas */
+    color: #333; /* Cor do texto mais suave */
+    background-color: #f4f4f4; /* Cor de fundo mais clara */
+    padding: 20px; /* Espaçamento ao redor da página */
+  }
+  
+  /* Estilo para o título principal */
+  h1 {
+    font-size: 42px; /* Tamanho maior para o título */
+    color: #2c3e50; /* Cor mais forte para o título */
+    text-align: center; /* Centraliza o título */
+    margin-bottom: 30px; /* Espaço abaixo do título */
+  }
+  
+  /* Estilo para os cabeçalhos das colunas na tabela */
+  th {
+    font-size: 20px; /* Aumenta o tamanho da fonte */
+    color: #fff; /* Cor do texto branco */
+    background-color: #34495e; /* Cor de fundo para o cabeçalho */
+    padding: 15px; /* Mais espaçamento nas células */
+    text-align: left; /* Alinha o texto à esquerda */
+  }
+  
+  /* Estilo para as células da tabela */
+  td {
+    font-size: 18px; /* Tamanho da fonte das células aumentado */
+    padding: 12px; /* Mais espaçamento dentro das células */
+    text-align: left; /* Alinha o texto à esquerda */
+    border-bottom: 1px solid #ddd; /* Linha divisória mais sutil */
+  }
+  
+  /* Estilo para a tabela em geral */
+  table {
+    width: 100%; /* Garantir que a tabela ocupe toda a largura */
+    border-collapse: collapse; /* Retira o espaçamento entre as células */
+    margin-top: 20px; /* Espaço superior */
+  }
+  
+  /* Estilo para os links */
+  a {
+    color: #3498db; /* Cor azul para links */
+    text-decoration: none; /* Remove o sublinhado */
+  }
+  
+  a:hover {
+    text-decoration: underline; /* Sublinha o link quando estiver sobre ele */
+  }
+  
+  /* Estilo para as linhas alternadas da tabela */
+  tr:nth-child(even) {
+    background-color: #ecf0f1; /* Cor de fundo alternada */
+  }
+  
+  /* Estilo para o botão (se houver) */
+  button {
+    font-size: 18px; /* Tamanho maior para o texto do botão */
+    padding: 15px 30px; /* Tamanho do botão aumentado */
+    background-color: #3498db; /* Cor do botão */
+    color: white; /* Cor do texto no botão */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #2980b9; /* Cor do botão quando sobrevoado */
+  }
+  

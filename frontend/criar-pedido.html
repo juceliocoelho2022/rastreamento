@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Criar Pedido | Track Brasil Express</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/pages/criar-pedido.css">
+  <script src="js/criar-pedido.js" defer></script> <!-- Referência para o arquivo JavaScript -->
+</head>
+<body>
+  <a href="dados-do-usuario.html" class="btn-back">
+    <button><i class="fas fa-arrow-left"></i> Voltar</button>
+  </a>
+
+  <div class="container">
+    <h2>Criar Novo Pedido</h2>
+
+    <form id="formPedido">
+      <label for="nomeDestinatario">Nome do Destinatário</label>
+      <input type="text" id="nomeDestinatario" name="nomeDestinatario" required>
+
+      <label for="codigoRastreio">Código de Rastreio</label>
+      <div class="codigo-box">
+        <input type="text" id="codigoRastreio" name="codigoRastreio" readonly>
+        <button type="button" onclick="gerarCodigoRastreio()">Gerar Código</button>
+      </div>
+
+      <!-- Outros campos do pedido podem ir aqui -->
+
+      <button type="submit" class="btn-enviar">Salvar Pedido</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Track Brasil Express - Todos os direitos reservados.</p>
+  </footer>
+  <script src="js/criar-pedido.js" defer></script>
+
+</body>
+</html>

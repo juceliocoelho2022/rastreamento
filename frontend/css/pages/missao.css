@@ -1,0 +1,127 @@
+/* Resetando alguns estilos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Corpo da página */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Garante que o conteúdo da página ocupe pelo menos a altura da tela */
+    background-image: 
+      url('../../img/fundo-futurista.png'), 
+      linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    background-size: cover, 400% 400%;
+    background-repeat: no-repeat, no-repeat;
+    background-position: center, center;
+    animation: gradientMove 15s ease infinite;
+    overflow: hidden;
+  }
+  
+  /* Animação de fundo */
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* Header fixo */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    color: white;
+    z-index: 1000;
+  }
+  
+  /* Barra superior do header */
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+  }
+  
+  /* Logo */
+  .logo img {
+    height: 50px;
+    filter: drop-shadow(0 0 10px #00e0ff88);
+  }
+  
+  /* Menu */
+  .menu {
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  .menu a:hover {
+    color: #00e0ff;
+  }
+  
+  /* Main content */
+  main {
+    margin-top: 100px; /* Ajuste para não sobrepor o header fixo */
+    width: 100%;
+    max-width: 1200px;
+    padding: 2rem;
+  }
+  
+  /* Container principal */
+  .container {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    text-align: center;
+  }
+  
+  /* Título da página */
+  .container h1 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color: #00e0ff;
+    text-shadow: 0 0 12px #00e0ff88;
+  }
+  
+  /* Texto da página */
+  .container p {
+    font-size: 1.3rem;
+    color: #ffffffcc;
+    margin-bottom: 2rem;
+  }
+  
+  /* Imagem da missão */
+  .missao-imagem {
+    width: 100%;
+    max-width: 600px; /* Aumentando o tamanho máximo da imagem */
+    height: auto;
+    margin-top: 2rem;
+    border-radius: 8px;
+    border: 5px solid #00e0ff; /* Adicionando contorno azul para destacar a imagem */
+    box-shadow: 0 0 15px rgba(0, 224, 255, 0.5); /* Sombra suave para dar destaque */
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 1rem;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.8);
+  }
+ 

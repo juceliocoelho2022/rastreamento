@@ -1,0 +1,65 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0d1117;
+  color: #f0f0f0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: #161b22;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 119, 255, 0.3);
+}
+
+h2 {
+  font-family: 'Orbitron', sans-serif;
+  color: #00b4ff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.lista .pedido {
+  background: #1c2128;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border-left: 4px solid #0077ff;
+}
+
+.lista .pedido p {
+  margin: 5px 0;
+}
+.filtros {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filtros select, .filtros button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.95rem;
+  background: #222;
+  color: white;
+}
+
+.filtros button {
+  background-color: #0077ff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.filtros button:hover {
+  background-color: #005ecc;
+}
+
+select {
+  background-color: #222;
+  color: #fff;
+}

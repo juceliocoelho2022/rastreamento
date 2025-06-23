@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Conta - Login</title>
+  <link rel="stylesheet" href="css/pages/login.css"> <!-- Referência ao CSS externo -->
+</head>
+<body>
+  <div class="box">
+    <h2>Minha Conta</h2>
+    <p>Digite seu e-mail ou telefone para iniciar a sessão</p>
+    <input type="text" id="login" placeholder="E-mail ou Telefone">
+    <button class="primary" onclick="salvarLogin()">Continuar</button>
+    <button class="secondary" onclick="window.location.href='criar-conta.html'">Criar Conta</button>
+    <button class="back-button" onclick="voltarParaTelaInicial()">Voltar para Tela Inicial</button>
+  </div>
+
+  <script src="js/login.js"></script> <!-- Referência ao JS externo -->
+</body>
+</html>

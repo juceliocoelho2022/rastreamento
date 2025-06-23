@@ -1,0 +1,221 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #00e0ff;
+    text-shadow: 0 0 10px #00e0ff88;
+}
+
+header .subtitulo {
+    font-size: 1.2rem;
+    color: #ffffffcc;
+    margin-top: 0.5rem;
+}
+/* Estilos para o cabeçalho */
+header {
+    text-align: center;
+    padding: 2rem 0;
+  }
+  
+  .imagem-profissional {
+    display: inline-block;
+    width: 80px; /* Ajuste conforme necessário */
+    height: auto;
+    margin-bottom: 1rem;
+  }
+  
+  .imagem-profissional img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  @media (max-width: 768px) {
+    .imagem-profissional {
+      width: 60px; /* Ajuste para telas menores */
+    }
+  }
+    
+/* Menu de navegação */
+nav.menu-solutions {
+    margin-top: 2rem;
+}
+
+nav.menu-solutions ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+}
+
+nav.menu-solutions li {
+    font-size: 1rem;
+}
+
+nav.menu-solutions a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav.menu-solutions a:hover {
+    background: #00c6ff;
+    color: #000;
+}
+
+/* Formulário de consulta */
+.formulario-consulta {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 400px;
+    width: 100%;
+    margin-top: 2rem;
+    backdrop-filter: blur(8px);
+}
+
+.formulario-consulta h2 {
+    font-size: 2rem;
+    color: #00e0ff;
+    margin-bottom: 1rem;
+}
+
+.formulario-consulta label {
+    font-size: 1rem;
+    color: #ffffffcc;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.formulario-consulta input {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #00e0ff;
+    border-radius: 8px;
+    background: transparent;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.formulario-consulta .botoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.formulario-consulta button,
+.formulario-consulta .botao-voltar-home {
+    padding: 0.75rem 2rem;
+    background: #00e0ff;
+    color: #0f2027;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 0 12px #00e0ff88;
+}
+
+.formulario-consulta button:hover,
+.formulario-consulta .botao-voltar-home:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00e0ffcc;
+}
+
+/* Linha do tempo */
+.linha-do-tempo {
+    margin-top: 3rem;
+    width: 100%;
+    max-width: 800px;
+}
+
+.linha-do-tempo h2 {
+    font-size: 2rem;
+    color: #00e0ff;
+    margin-bottom: 1rem;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.timeline-step {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: transform 0.2s ease;
+}
+
+.timeline-step:hover {
+    transform: translateX(10px);
+}
+
+.timeline-step .icon {
+    font-size: 2rem;
+    color: #00e0ff;
+}
+
+.timeline-step h4 {
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.timeline-step p {
+    font-size: 1rem;
+    color: #ffffffcc;
+}
+
+.timeline-step .data {
+    font-size: 0.9rem;
+    color: #ffffff99;
+}
+
+.timeline-step.ativo {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+/* Rodapé */
+footer {
+    margin-top: auto;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    font-size: 1rem;
+}

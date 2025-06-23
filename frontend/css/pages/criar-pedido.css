@@ -1,0 +1,97 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0d1117;
+    color: #f0f0f0;
+    padding: 20px;
+  }
+  
+  .container {
+    max-width: 600px;
+    margin: auto;
+    background: #161b22;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0, 119, 255, 0.3);
+  }
+  
+  h2 {
+    font-family: 'Orbitron', sans-serif;
+    text-align: center;
+    color: #00b4ff;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-top: 20px;
+    font-weight: 600;
+  }
+  
+  input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 5px;
+    background-color: #222;
+    color: #fff;
+  }
+  
+  .codigo-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  
+  .codigo-box input {
+    flex: 1;
+  }
+  
+  .codigo-box button {
+    background: #0077ff;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .codigo-box button:hover {
+    background: #005ecc;
+  }
+  
+  .btn-enviar {
+    margin-top: 30px;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    background: #00d084;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .btn-enviar:hover {
+    background: #00a76b;
+  }
+  
+  .btn-back button {
+    background-color: transparent;
+    border: none;
+    color: #00b4ff;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .btn-back i {
+    margin-right: 6px;
+  }
+  

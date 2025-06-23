@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta de Rastreamento</title>
+    <link rel="stylesheet" href="css/pages/pedidos.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header>
+        <section class="imagem-profissional">
+            <img src="img/logo-mini.png" alt="Caminhão de entrega" class="decor-caminhao">
+        </section>
+        <h1>📦 Consulta de Rastreamento</h1>
+        <p class="subtitulo">Acompanhe o status e desempenho da sua entrega em tempo real.</p>
+    </header>
+
+    <nav class="menu-solutions">
+        <ul>
+            <li><a href="seuspedidos.html">Meus Pedidos</a></li>
+            <li><a href="historico-pedidos.html">Histórico de Pedidos</a></li>
+            <li><a href="#devolucoes">Devoluções e Reembolsos</a></li>
+            <li><a href="#pagamento">Configurações de Pagamento</a></li>
+            <li><a href="#vales">Vales-presente</a></li>
+            <li><a href="#transportadora">Informações da Transportadora</a></li>
+            <li><a href="#conta">Configurações de Conta</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="formulario-consulta" id="rastreamento">
+            <h2>🔍 Consultar Pedido</h2>
+            <form id="trackingForm">
+                <label for="trackingNumber">Informe seu número de rastreamento:</label>
+                <input type="text" id="trackingNumber" name="trackingNumber" placeholder="Ex: ABC123456BR" required />
+                <div class="botoes">
+                    <button type="submit">Consultar</button>
+                    <a href="index.html" class="botao-voltar-home">🏠 Voltar à Tela Inicial</a>
+                </div>
+            </form>
+            <div id="responseMessage" style="display:none;">
+                <p class="mensagem-sucesso">✅ Consulta realizada com sucesso! O seu pedido está sendo processado.</p>
+            </div>
+        </section>
+
+        <section class="linha-do-tempo">
+            <h2>🚚 Rastro da Encomenda</h2>
+            <div class="timeline">
+                <div class="timeline-step ativo">
+                    <div class="icon">📮</div>
+                    <h4>Postado</h4>
+                    <p>O cliente postou a encomenda na agência.</p>
+                    <span class="data">20/04/2025</span>
+                </div>
+                <div class="timeline-step ativo">
+                    <div class="icon">🏢</div>
+                    <h4>Recebido na Empresa</h4>
+                    <p>O pacote chegou no centro de distribuição.</p>
+                    <span class="data">21/04/2025</span>
+                </div>
+                <div class="timeline-step ativo">
+                    <div class="icon">🚛</div>
+                    <h4>Em Transporte</h4>
+                    <p>Está a caminho da cidade de destino.</p>
+                    <span class="data">22/04/2025</span>
+                </div>
+                <div class="timeline-step">
+                    <div class="icon">📦</div>
+                    <h4>Saiu para Entrega</h4>
+                    <p>O entregador está levando até você.</p>
+                    <span class="data">--/--</span>
+                </div>
+                <div class="timeline-step">
+                    <div class="icon">✅</div>
+                    <h4>Entregue</h4>
+                    <p>Entrega realizada com sucesso!</p>
+                    <span class="data">--/--</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Rastreio Inteligente. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/pedidos.js"></script>
+</body>
+
+</html>
