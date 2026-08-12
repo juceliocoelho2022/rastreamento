@@ -55,7 +55,13 @@ router.post('/logout', (req, res) => {
 
 router.get('/me', requireAuth, (req, res) => {
   const user = authService.findById(req.user.id);
-  if (!user) return res.status(404).json({ erro: 'Usuário não encontrado' });
+  if (!user) {
+    // Token válido mas aponta para um usuário que não existe mais (ex: conta
+    // removida) — trata como sessão inválida em vez de erro genérico, e
+    // limpa o cookie para não continuar sendo reenviado a cada requisição.
+    clearAuthCookie(res);
+    return res.status(401).json({ erro: 'Sessão inválida' });
+  }
   res.json({ user });
 });
 
