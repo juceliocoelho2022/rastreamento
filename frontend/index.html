@@ -1,71 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Track Brasil Express</title>
-  <link rel="stylesheet" href="css/geral/style.css" />
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-</head>
-
-<body>
-  <header class="top-bar">
-    <div class="logo">
-      <img src="img/logo-mini.png" alt="Track Brasil Express Logo" />
-    </div>
-    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-    <nav class="menu" id="menu">
-      <a href="index.html">Início</a>
-      <a href="trackbrasilexpress.html">Sobre a Track Brasil Express</a>
-      <div class="dropdown">
-        <a href="#" class="dropbtn">Pedidos ▾</a>
-        <div class="dropdown-content">
-          <a href="criar-pedido.html">Criar Pedido</a>
-          <a href="pedidos.html">Meus Pedidos</a>
-          <a href="rastreamento.html">Rastrear Encomenda</a>
-        </div>
-      </div>
-      <a href="suporte.html">Contato</a>
-    </nav>
-  </header>
-  
-
-  <div class="container">
-    <h1>Bem-vindo ao Futuro da Entrega</h1>
-    <p>Controle, velocidade e rastreamento em tempo real com tecnologia de ponta.</p>
-    <a href="envio.html">
-      <button class="btn" onclick="tocarSom()">Faça o Envio da sua Encomenda</button>
-    </a>
-
-    <section class="consulta-frete">
-      <h2>Pronto para embarque?</h2>
-      <p>Consulte fretes para novos embarques e tarifas terrestres.</p>
-      <form id="freteForm">
-        <div class="campo">
-          <label for="origem">Origem</label>
-          <input type="text" id="origem" name="origem" placeholder="Ex: São Paulo, Brasil" required>
-        </div>
-        <div class="campo">
-          <label for="destino">Destino</label>
-          <input type="text" id="destino" name="destino" placeholder="Ex: Rio de Janeiro, Brasil" required>
-        </div>
-        <div class="campo">
-          <label for="itinerario">Ver itinerários</label>
-          <select id="itinerario" name="itinerario">
-            <option value="1">Rota 1</option>
-            <option value="2">Rota 2</option>
-            <option value="3">Rota 3</option>
-          </select>
-        </div>
-        <div class="campo">
-          <button type="submit">Consultar Frete</button>
-        </div>
-      </form>
-    </section>
-
-    
-  <script src="js/tarifa.js"></script>
-</body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/img/logo-mini.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Track Brasil Express — rastreamento e envio de encomendas." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Track Brasil Express</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

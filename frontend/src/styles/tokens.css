@@ -1,0 +1,38 @@
+/*
+ * Fonte única para o "cyan de marca" que antes existia em ~5 variantes
+ * quase idênticas espalhadas por ~90 valores hex hardcoded no CSS legado.
+ */
+:root {
+  --color-accent: #00e0ff;
+  --color-accent-strong: #00bcd4;
+  --color-accent-glow: rgba(0, 224, 255, 0.55);
+
+  --color-bg-navy-start: #0f2027;
+  --color-bg-navy-mid: #203a43;
+  --color-bg-navy-end: #2c5364;
+
+  --color-text: #f5f9fb;
+  --color-text-muted: #b7c4c9;
+  --color-danger: #ff5c5c;
+  --color-success: #3ddc84;
+
+  --color-glass-bg: rgba(0, 0, 0, 0.4);
+  --color-glass-border: rgba(255, 255, 255, 0.08);
+  --blur-glass: 8px;
+
+  --radius-pill: 25px;
+  --radius-card: 12px;
+
+  --font-heading: 'Orbitron', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+
+  --shadow-glow: 0 0 12px var(--color-accent-glow);
+  --transition-fast: 0.2s ease;
+}

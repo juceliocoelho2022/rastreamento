@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+
+# backend
+backend/.env
+backend/src/db/data/*.db
+backend/src/db/data/*.db-journal
+
+# frontend
+frontend/dist/
+
+# editor / os
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*
